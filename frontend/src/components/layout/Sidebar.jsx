@@ -4,7 +4,6 @@ import {
   FileSearch,
   LayoutDashboard,
   PanelLeftClose,
-  PanelLeftOpen,
   Upload,
   X,
 } from "lucide-react"
@@ -114,11 +113,15 @@ export function Sidebar({
                 e.stopPropagation()
                 onToggleCollapse?.()
               }}
-              className="inline-flex size-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/85 transition hover:bg-white/10 hover:text-white"
+              className="inline-flex size-11 items-center justify-center rounded-xl border border-[rgba(232,200,114,0.28)] bg-[linear-gradient(160deg,rgba(232,200,114,0.18),rgba(255,255,255,0.04))] transition hover:border-[rgba(232,200,114,0.45)] hover:bg-[rgba(232,200,114,0.22)]"
               aria-label="Expand sidebar"
               title="Expand"
             >
-              <PanelLeftOpen className="size-5" strokeWidth={1.9} />
+              <img
+                src="/eagle-force-logo.png"
+                alt="Eagle Force"
+                className="h-8 w-8 object-contain"
+              />
             </button>
           )}
         </div>
