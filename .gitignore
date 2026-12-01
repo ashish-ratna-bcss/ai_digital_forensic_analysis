@@ -21,3 +21,8 @@ build/
 .vercel/
 .snowflake/
 .v0-trash/
+
+# Runtime uploads (keep folder)
+frontend/src/data/uploads/*
+!frontend/src/data/uploads/.gitkeep
+frontend/src/data/jobs.json.tmp

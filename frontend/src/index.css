@@ -198,11 +198,67 @@
 html,
 body,
 #root {
-  min-height: 100%;
+  height: 100%;
   width: 100%;
+  max-width: 100%;
   margin: 0;
 }
 
 body {
   overflow-x: hidden;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+.powered-by-glass {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(
+    165deg,
+    rgb(255 255 255 / 0.22),
+    rgb(255 255 255 / 0.1) 50%,
+    rgb(180 210 255 / 0.14)
+  );
+  border: 1px solid rgb(255 255 255 / 0.28);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    0 6px 18px rgb(0 0 0 / 0.16);
+  backdrop-filter: blur(12px) saturate(1.2);
+  -webkit-backdrop-filter: blur(12px) saturate(1.2);
+}
+
+.powered-by-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    transparent 42%,
+    rgb(255 255 255 / 0.28) 50%,
+    transparent 58%,
+    transparent 100%
+  );
+  background-size: 240% 100%;
+  animation: powered-by-glass-shine 6s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes powered-by-glass-shine {
+  0% {
+    background-position: 130% 0;
+  }
+  100% {
+    background-position: -130% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .powered-by-glass::before {
+    animation: none;
+  }
 }

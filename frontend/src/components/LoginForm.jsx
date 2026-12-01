@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { useNavigate } from "react-router-dom"
 import { Eye, EyeOff, Lock, ShieldCheck, User } from "lucide-react"
 import {
   EagleButton,
@@ -6,12 +7,14 @@ import {
   EagleGlassCard,
   EagleInput,
 } from "@/components/eagle"
+import { login } from "@/lib/auth"
 import { cn } from "@/lib/utils"
 
 const DEFAULT_USERNAME = "admin"
 const DEFAULT_PASSWORD = "admin@123"
 
 export function LoginForm({ className }) {
+  const navigate = useNavigate()
   const [username, setUsername] = useState(DEFAULT_USERNAME)
   const [password, setPassword] = useState(DEFAULT_PASSWORD)
   const [showPassword, setShowPassword] = useState(false)
@@ -33,18 +36,22 @@ export function LoginForm({ className }) {
 
     setLoading(true)
     window.setTimeout(() => {
-      setLoading(false)
-
       const isDefaultDemo =
         username.trim() === DEFAULT_USERNAME && password === DEFAULT_PASSWORD
 
-      setMessage({
-        type: isDefaultDemo ? "success" : "error",
-        text: isDefaultDemo
-          ? "Signed in with demo credentials (admin / admin@123)."
-          : "Invalid credentials. Use admin / admin@123 for now.",
-      })
-    }, 700)
+      if (!isDefaultDemo) {
+        setLoading(false)
+        setMessage({
+          type: "error",
+          text: "Invalid credentials. Use admin / admin@123 for now.",
+        })
+        return
+      }
+
+      login(username.trim(), { remember })
+      setLoading(false)
+      navigate("/app/dashboard", { replace: true })
+    }, 650)
   }
 
   return (
@@ -137,7 +144,8 @@ export function LoginForm({ className }) {
           className="mt-0.5 size-3.5 shrink-0 text-[var(--eagle-gold-400)]"
           aria-hidden="true"
         />
-        Protected channel for Eagle Force Digital Forensic Department. Unauthorized access is prohibited.
+        Protected channel for Eagle Force Digital Forensic Department. Unauthorized access is
+        prohibited.
       </p>
     </EagleGlassCard>
   )

@@ -1,0 +1,1332 @@
+{
+  "serial": 5,
+  "jobs": [
+    {
+      "id": "job-1796123623107-ahav35",
+      "caseId": "SER-2026-0005",
+      "firProvided": false,
+      "name": "gg",
+      "phone": "gege",
+      "label": "SER-2026-0005 - gg - gege",
+      "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+      "zipSize": 1630632,
+      "storedFileName": "1796123623107-BLURA_SAGA_responsive_login_handoff.zip",
+      "storedPath": "src/data/uploads/1796123623107-BLURA_SAGA_responsive_login_handoff.zip",
+      "checksum": "sha256:job1796123623107",
+      "status": "Ready",
+      "currentStep": "complete",
+      "createdAt": "2026-12-01T11:13:43.107Z",
+      "updatedAt": "2026-12-01T11:13:50.952Z",
+      "artifacts": [
+        {
+          "id": "job-1796123623107-ahav35-chat",
+          "name": "chat_export.json",
+          "type": "file",
+          "ext": "json",
+          "size": "2.4 MB",
+          "bytes": 2516582.4,
+          "modified": "Dec 01, 2026, 04:43 PM",
+          "modifiedAt": "2026-12-01T11:13:50.952Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-1796123623107-ahav35-contacts",
+          "name": "contacts.csv",
+          "type": "file",
+          "ext": "csv",
+          "size": "420 KB",
+          "bytes": 430080,
+          "modified": "Dec 01, 2026, 04:43 PM",
+          "modifiedAt": "2026-12-01T11:13:50.952Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-1796123623107-ahav35-media",
+          "name": "media_index.xml",
+          "type": "file",
+          "ext": "xml",
+          "size": "860 KB",
+          "bytes": 880640,
+          "modified": "Dec 01, 2026, 04:43 PM",
+          "modifiedAt": "2026-12-01T11:13:50.952Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-1796123623107-ahav35-report",
+          "name": "AI_Summary.pdf",
+          "type": "file",
+          "ext": "pdf",
+          "size": "1.1 MB",
+          "bytes": 1153433.6,
+          "modified": "Dec 01, 2026, 04:43 PM",
+          "modifiedAt": "2026-12-01T11:13:50.952Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-1796123623107-ahav35-hash",
+          "name": "hash_manifest.txt",
+          "type": "file",
+          "ext": "txt",
+          "size": "12 KB",
+          "bytes": 12288,
+          "modified": "Dec 01, 2026, 04:43 PM",
+          "modifiedAt": "2026-12-01T11:13:50.952Z",
+          "status": "Ready"
+        }
+      ],
+      "pipeline": [
+        {
+          "id": "intake",
+          "label": "Intake",
+          "description": "ZIP registered and queued for processing",
+          "status": "completed",
+          "startedAt": "2026-12-01T11:13:43.107Z",
+          "completedAt": "2026-12-01T11:13:43.107Z",
+          "data": {
+            "caseId": "SER-2026-0005",
+            "subject": "gg",
+            "phone": "gege",
+            "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+            "zipSize": "1.6 MB",
+            "receivedAt": "2026-12-01T11:13:43.107Z",
+            "checksum": "sha256:job1796123623107",
+            "storedAs": "1796123623107-BLURA_SAGA_responsive_login_handoff.zip",
+            "notes": "ZIP accepted into Digital Forensic intake queue.",
+            "files": [
+              {
+                "name": "BLURA_SAGA_responsive_login_handoff.zip",
+                "size": "1.6 MB",
+                "type": "zip"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "description": "Archive unpacked and file tree built",
+          "status": "completed",
+          "startedAt": "2026-12-01T11:13:43.107Z",
+          "completedAt": "2026-12-01T11:13:44.529Z",
+          "data": {
+            "caseId": "SER-2026-0005",
+            "subject": "gg",
+            "phone": "gege",
+            "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+            "zipSize": "1.6 MB",
+            "unpackedAt": "2026-12-01T11:13:44.529Z",
+            "entries": 5,
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parse",
+          "label": "Parse & index",
+          "description": "Artifacts parsed and indexed",
+          "status": "completed",
+          "startedAt": "2026-12-01T11:13:44.529Z",
+          "completedAt": "2026-12-01T11:13:46.134Z",
+          "data": {
+            "caseId": "SER-2026-0005",
+            "subject": "gg",
+            "phone": "gege",
+            "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+            "zipSize": "1.6 MB",
+            "indexedItems": 5,
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 04:43 PM"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 04:43 PM"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 04:43 PM"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 04:43 PM"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 04:43 PM"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ai",
+          "label": "AI analysis",
+          "description": "Automated forensic analysis",
+          "status": "completed",
+          "startedAt": "2026-12-01T11:13:46.134Z",
+          "completedAt": "2026-12-01T11:13:47.740Z",
+          "data": {
+            "caseId": "SER-2026-0005",
+            "subject": "gg",
+            "phone": "gege",
+            "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+            "zipSize": "1.6 MB",
+            "model": "Eagle-DF-AI v1",
+            "findings": [
+              "Primary device identity matched to subject phone.",
+              "Timeline clusters generated for last 30 days.",
+              "Priority artifacts flagged for examiner review."
+            ],
+            "confidence": "0.86"
+          }
+        },
+        {
+          "id": "review",
+          "label": "Examiner review",
+          "description": "Human verification of findings",
+          "status": "completed",
+          "startedAt": "2026-12-01T11:13:47.740Z",
+          "completedAt": "2026-12-01T11:13:49.347Z",
+          "data": {
+            "caseId": "SER-2026-0005",
+            "subject": "gg",
+            "phone": "gege",
+            "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+            "zipSize": "1.6 MB",
+            "reviewer": "Forensic Admin",
+            "checklist": [
+              {
+                "item": "Chain of custody verified",
+                "done": true
+              },
+              {
+                "item": "Hash match confirmed",
+                "done": true
+              },
+              {
+                "item": "AI findings validated",
+                "done": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "complete",
+          "label": "Complete",
+          "description": "Case package ready for explorer",
+          "status": "completed",
+          "startedAt": "2026-12-01T11:13:49.347Z",
+          "completedAt": "2026-12-01T11:13:50.952Z",
+          "data": {
+            "caseId": "SER-2026-0005",
+            "subject": "gg",
+            "phone": "gege",
+            "zipName": "BLURA_SAGA_responsive_login_handoff.zip",
+            "zipSize": "1.6 MB",
+            "packageReady": true,
+            "explorerPath": "SER-2026-0005 - gg - gege",
+            "report": "AI_Summary.pdf",
+            "completedAt": "2026-12-01T11:13:50.952Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "job-demo-extract",
+      "caseId": "FIR-101",
+      "firProvided": true,
+      "name": "Ravi Kumar",
+      "phone": "9876500001",
+      "label": "FIR-101 - Ravi Kumar - 9876500001",
+      "zipName": "iphone_extract.zip",
+      "zipSize": 4508876800,
+      "storedFileName": "job-demo-extract.zip",
+      "storedPath": "src/data/uploads/job-demo-extract.zip",
+      "checksum": "sha256:jobdemoextract",
+      "status": "Extracting",
+      "currentStep": "extract",
+      "createdAt": "2026-12-01T08:10:00.000Z",
+      "updatedAt": "2026-12-01T10:10:00.000Z",
+      "freezePipeline": true,
+      "artifacts": [
+        {
+          "id": "job-demo-extract-chat",
+          "name": "chat_export.json",
+          "type": "file",
+          "ext": "json",
+          "size": "2.4 MB",
+          "bytes": 2516582,
+          "modified": "Dec 01, 2026, 01:40 PM",
+          "modifiedAt": "2026-12-01T08:10:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-extract-contacts",
+          "name": "contacts.csv",
+          "type": "file",
+          "ext": "csv",
+          "size": "420 KB",
+          "bytes": 430080,
+          "modified": "Dec 01, 2026, 01:40 PM",
+          "modifiedAt": "2026-12-01T08:10:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-extract-media",
+          "name": "media_index.xml",
+          "type": "file",
+          "ext": "xml",
+          "size": "860 KB",
+          "bytes": 880640,
+          "modified": "Dec 01, 2026, 01:40 PM",
+          "modifiedAt": "2026-12-01T08:10:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-extract-report",
+          "name": "AI_Summary.pdf",
+          "type": "file",
+          "ext": "pdf",
+          "size": "1.1 MB",
+          "bytes": 1153434,
+          "modified": "Dec 01, 2026, 01:40 PM",
+          "modifiedAt": "2026-12-01T08:10:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-extract-hash",
+          "name": "hash_manifest.txt",
+          "type": "file",
+          "ext": "txt",
+          "size": "12 KB",
+          "bytes": 12288,
+          "modified": "Dec 01, 2026, 01:40 PM",
+          "modifiedAt": "2026-12-01T08:10:00.000Z",
+          "status": "Queued"
+        }
+      ],
+      "pipeline": [
+        {
+          "id": "intake",
+          "label": "Intake",
+          "description": "ZIP registered and queued for processing",
+          "status": "completed",
+          "startedAt": "2026-12-01T08:10:00.000Z",
+          "completedAt": "2026-12-01T10:10:00.000Z",
+          "data": {
+            "caseId": "FIR-101",
+            "subject": "Ravi Kumar",
+            "phone": "9876500001",
+            "zipName": "iphone_extract.zip",
+            "zipSize": "4.2 GB",
+            "receivedAt": "2026-12-01T08:10:00.000Z",
+            "checksum": "sha256:jobdemoextract",
+            "storedAs": "job-demo-extract.zip",
+            "files": [
+              {
+                "name": "iphone_extract.zip",
+                "size": "4.2 GB",
+                "type": "zip"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "description": "Archive unpacked and file tree built",
+          "status": "running",
+          "startedAt": "2026-12-01T10:10:00.000Z",
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "parse",
+          "label": "Parse & index",
+          "description": "Artifacts parsed and indexed",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "ai",
+          "label": "AI analysis",
+          "description": "Automated forensic analysis",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "review",
+          "label": "Examiner review",
+          "description": "Human verification of findings",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "complete",
+          "label": "Complete",
+          "description": "Case package ready for explorer",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "job-demo-parse",
+      "caseId": "FIR-108",
+      "firProvided": true,
+      "name": "Sneha Reddy",
+      "phone": "9876500002",
+      "label": "FIR-108 - Sneha Reddy - 9876500002",
+      "zipName": "samsung_dump.zip",
+      "zipSize": 2147483648,
+      "storedFileName": "job-demo-parse.zip",
+      "storedPath": "src/data/uploads/job-demo-parse.zip",
+      "checksum": "sha256:jobdemoparse",
+      "status": "Parsing",
+      "currentStep": "parse",
+      "createdAt": "2026-12-01T08:40:00.000Z",
+      "updatedAt": "2026-12-01T10:40:00.000Z",
+      "freezePipeline": true,
+      "artifacts": [
+        {
+          "id": "job-demo-parse-chat",
+          "name": "chat_export.json",
+          "type": "file",
+          "ext": "json",
+          "size": "2.4 MB",
+          "bytes": 2516582,
+          "modified": "Dec 01, 2026, 02:10 PM",
+          "modifiedAt": "2026-12-01T08:40:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-parse-contacts",
+          "name": "contacts.csv",
+          "type": "file",
+          "ext": "csv",
+          "size": "420 KB",
+          "bytes": 430080,
+          "modified": "Dec 01, 2026, 02:10 PM",
+          "modifiedAt": "2026-12-01T08:40:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-parse-media",
+          "name": "media_index.xml",
+          "type": "file",
+          "ext": "xml",
+          "size": "860 KB",
+          "bytes": 880640,
+          "modified": "Dec 01, 2026, 02:10 PM",
+          "modifiedAt": "2026-12-01T08:40:00.000Z",
+          "status": "Analyzing"
+        },
+        {
+          "id": "job-demo-parse-report",
+          "name": "AI_Summary.pdf",
+          "type": "file",
+          "ext": "pdf",
+          "size": "1.1 MB",
+          "bytes": 1153434,
+          "modified": "Dec 01, 2026, 02:10 PM",
+          "modifiedAt": "2026-12-01T08:40:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-parse-hash",
+          "name": "hash_manifest.txt",
+          "type": "file",
+          "ext": "txt",
+          "size": "12 KB",
+          "bytes": 12288,
+          "modified": "Dec 01, 2026, 02:10 PM",
+          "modifiedAt": "2026-12-01T08:40:00.000Z",
+          "status": "Ready"
+        }
+      ],
+      "pipeline": [
+        {
+          "id": "intake",
+          "label": "Intake",
+          "description": "ZIP registered and queued for processing",
+          "status": "completed",
+          "startedAt": "2026-12-01T08:40:00.000Z",
+          "completedAt": "2026-12-01T10:40:00.000Z",
+          "data": {
+            "caseId": "FIR-108",
+            "subject": "Sneha Reddy",
+            "phone": "9876500002",
+            "zipName": "samsung_dump.zip",
+            "zipSize": "2.0 GB",
+            "receivedAt": "2026-12-01T08:40:00.000Z",
+            "checksum": "sha256:jobdemoparse",
+            "storedAs": "job-demo-parse.zip",
+            "files": [
+              {
+                "name": "samsung_dump.zip",
+                "size": "2.0 GB",
+                "type": "zip"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "description": "Archive unpacked and file tree built",
+          "status": "completed",
+          "startedAt": "2026-12-01T08:40:00.000Z",
+          "completedAt": "2026-12-01T10:40:00.000Z",
+          "data": {
+            "caseId": "FIR-108",
+            "subject": "Sneha Reddy",
+            "phone": "9876500002",
+            "zipName": "samsung_dump.zip",
+            "zipSize": "2.0 GB",
+            "entries": 5,
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parse",
+          "label": "Parse & index",
+          "description": "Artifacts parsed and indexed",
+          "status": "running",
+          "startedAt": "2026-12-01T10:40:00.000Z",
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "ai",
+          "label": "AI analysis",
+          "description": "Automated forensic analysis",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "review",
+          "label": "Examiner review",
+          "description": "Human verification of findings",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "complete",
+          "label": "Complete",
+          "description": "Case package ready for explorer",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "job-demo-ai",
+      "caseId": "SER-2026-0003",
+      "firProvided": false,
+      "name": "Imran Ali",
+      "phone": "9876500003",
+      "label": "SER-2026-0003 - Imran Ali - 9876500003",
+      "zipName": "laptop_image.zip",
+      "zipSize": 8589934592,
+      "storedFileName": "job-demo-ai.zip",
+      "storedPath": "src/data/uploads/job-demo-ai.zip",
+      "checksum": "sha256:jobdemoai",
+      "status": "AI analysis",
+      "currentStep": "ai",
+      "createdAt": "2026-12-01T09:05:00.000Z",
+      "updatedAt": "2026-12-01T10:05:00.000Z",
+      "freezePipeline": true,
+      "artifacts": [
+        {
+          "id": "job-demo-ai-chat",
+          "name": "chat_export.json",
+          "type": "file",
+          "ext": "json",
+          "size": "2.4 MB",
+          "bytes": 2516582,
+          "modified": "Dec 01, 2026, 02:35 PM",
+          "modifiedAt": "2026-12-01T09:05:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ai-contacts",
+          "name": "contacts.csv",
+          "type": "file",
+          "ext": "csv",
+          "size": "420 KB",
+          "bytes": 430080,
+          "modified": "Dec 01, 2026, 02:35 PM",
+          "modifiedAt": "2026-12-01T09:05:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ai-media",
+          "name": "media_index.xml",
+          "type": "file",
+          "ext": "xml",
+          "size": "860 KB",
+          "bytes": 880640,
+          "modified": "Dec 01, 2026, 02:35 PM",
+          "modifiedAt": "2026-12-01T09:05:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ai-report",
+          "name": "AI_Summary.pdf",
+          "type": "file",
+          "ext": "pdf",
+          "size": "1.1 MB",
+          "bytes": 1153434,
+          "modified": "Dec 01, 2026, 02:35 PM",
+          "modifiedAt": "2026-12-01T09:05:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-ai-hash",
+          "name": "hash_manifest.txt",
+          "type": "file",
+          "ext": "txt",
+          "size": "12 KB",
+          "bytes": 12288,
+          "modified": "Dec 01, 2026, 02:35 PM",
+          "modifiedAt": "2026-12-01T09:05:00.000Z",
+          "status": "Ready"
+        }
+      ],
+      "pipeline": [
+        {
+          "id": "intake",
+          "label": "Intake",
+          "description": "ZIP registered and queued for processing",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:05:00.000Z",
+          "completedAt": "2026-12-01T10:05:00.000Z",
+          "data": {
+            "caseId": "SER-2026-0003",
+            "subject": "Imran Ali",
+            "phone": "9876500003",
+            "zipName": "laptop_image.zip",
+            "zipSize": "8.0 GB",
+            "receivedAt": "2026-12-01T09:05:00.000Z",
+            "checksum": "sha256:jobdemoai",
+            "storedAs": "job-demo-ai.zip",
+            "files": [
+              {
+                "name": "laptop_image.zip",
+                "size": "8.0 GB",
+                "type": "zip"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "description": "Archive unpacked and file tree built",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:05:00.000Z",
+          "completedAt": "2026-12-01T10:05:00.000Z",
+          "data": {
+            "caseId": "SER-2026-0003",
+            "subject": "Imran Ali",
+            "phone": "9876500003",
+            "zipName": "laptop_image.zip",
+            "zipSize": "8.0 GB",
+            "entries": 5,
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parse",
+          "label": "Parse & index",
+          "description": "Artifacts parsed and indexed",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:05:00.000Z",
+          "completedAt": "2026-12-01T10:05:00.000Z",
+          "data": {
+            "caseId": "SER-2026-0003",
+            "subject": "Imran Ali",
+            "phone": "9876500003",
+            "zipName": "laptop_image.zip",
+            "zipSize": "8.0 GB",
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 02:35 PM"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 02:35 PM"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 02:35 PM"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 02:35 PM"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 02:35 PM"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ai",
+          "label": "AI analysis",
+          "description": "Automated forensic analysis",
+          "status": "running",
+          "startedAt": "2026-12-01T10:05:00.000Z",
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "review",
+          "label": "Examiner review",
+          "description": "Human verification of findings",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "complete",
+          "label": "Complete",
+          "description": "Case package ready for explorer",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "job-demo-review",
+      "caseId": "FIR-120",
+      "firProvided": true,
+      "name": "Priya Nair",
+      "phone": "9876500004",
+      "label": "FIR-120 - Priya Nair - 9876500004",
+      "zipName": "whatsapp_export.zip",
+      "zipSize": 524288000,
+      "storedFileName": "job-demo-review.zip",
+      "storedPath": "src/data/uploads/job-demo-review.zip",
+      "checksum": "sha256:jobdemoreview",
+      "status": "In review",
+      "currentStep": "review",
+      "createdAt": "2026-12-01T09:30:00.000Z",
+      "updatedAt": "2026-12-01T10:30:00.000Z",
+      "freezePipeline": true,
+      "artifacts": [
+        {
+          "id": "job-demo-review-chat",
+          "name": "chat_export.json",
+          "type": "file",
+          "ext": "json",
+          "size": "2.4 MB",
+          "bytes": 2516582,
+          "modified": "Dec 01, 2026, 03:00 PM",
+          "modifiedAt": "2026-12-01T09:30:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-review-contacts",
+          "name": "contacts.csv",
+          "type": "file",
+          "ext": "csv",
+          "size": "420 KB",
+          "bytes": 430080,
+          "modified": "Dec 01, 2026, 03:00 PM",
+          "modifiedAt": "2026-12-01T09:30:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-review-media",
+          "name": "media_index.xml",
+          "type": "file",
+          "ext": "xml",
+          "size": "860 KB",
+          "bytes": 880640,
+          "modified": "Dec 01, 2026, 03:00 PM",
+          "modifiedAt": "2026-12-01T09:30:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-review-report",
+          "name": "AI_Summary.pdf",
+          "type": "file",
+          "ext": "pdf",
+          "size": "1.1 MB",
+          "bytes": 1153434,
+          "modified": "Dec 01, 2026, 03:00 PM",
+          "modifiedAt": "2026-12-01T09:30:00.000Z",
+          "status": "Queued"
+        },
+        {
+          "id": "job-demo-review-hash",
+          "name": "hash_manifest.txt",
+          "type": "file",
+          "ext": "txt",
+          "size": "12 KB",
+          "bytes": 12288,
+          "modified": "Dec 01, 2026, 03:00 PM",
+          "modifiedAt": "2026-12-01T09:30:00.000Z",
+          "status": "Ready"
+        }
+      ],
+      "pipeline": [
+        {
+          "id": "intake",
+          "label": "Intake",
+          "description": "ZIP registered and queued for processing",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:30:00.000Z",
+          "completedAt": "2026-12-01T10:30:00.000Z",
+          "data": {
+            "caseId": "FIR-120",
+            "subject": "Priya Nair",
+            "phone": "9876500004",
+            "zipName": "whatsapp_export.zip",
+            "zipSize": "500.0 MB",
+            "receivedAt": "2026-12-01T09:30:00.000Z",
+            "checksum": "sha256:jobdemoreview",
+            "storedAs": "job-demo-review.zip",
+            "files": [
+              {
+                "name": "whatsapp_export.zip",
+                "size": "500.0 MB",
+                "type": "zip"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "description": "Archive unpacked and file tree built",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:30:00.000Z",
+          "completedAt": "2026-12-01T10:30:00.000Z",
+          "data": {
+            "caseId": "FIR-120",
+            "subject": "Priya Nair",
+            "phone": "9876500004",
+            "zipName": "whatsapp_export.zip",
+            "zipSize": "500.0 MB",
+            "entries": 5,
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parse",
+          "label": "Parse & index",
+          "description": "Artifacts parsed and indexed",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:30:00.000Z",
+          "completedAt": "2026-12-01T10:30:00.000Z",
+          "data": {
+            "caseId": "FIR-120",
+            "subject": "Priya Nair",
+            "phone": "9876500004",
+            "zipName": "whatsapp_export.zip",
+            "zipSize": "500.0 MB",
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 03:00 PM"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 03:00 PM"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 03:00 PM"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 03:00 PM"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 03:00 PM"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ai",
+          "label": "AI analysis",
+          "description": "Automated forensic analysis",
+          "status": "completed",
+          "startedAt": "2026-12-01T09:30:00.000Z",
+          "completedAt": "2026-12-01T10:30:00.000Z",
+          "data": {
+            "caseId": "FIR-120",
+            "subject": "Priya Nair",
+            "phone": "9876500004",
+            "zipName": "whatsapp_export.zip",
+            "zipSize": "500.0 MB",
+            "model": "Eagle-DF-AI v1",
+            "confidence": "0.86",
+            "findings": [
+              "Primary device identity matched to subject phone.",
+              "Timeline clusters generated for last 30 days.",
+              "Priority artifacts flagged for examiner review."
+            ]
+          }
+        },
+        {
+          "id": "review",
+          "label": "Examiner review",
+          "description": "Human verification of findings",
+          "status": "running",
+          "startedAt": "2026-12-01T10:30:00.000Z",
+          "completedAt": null,
+          "data": null
+        },
+        {
+          "id": "complete",
+          "label": "Complete",
+          "description": "Case package ready for explorer",
+          "status": "pending",
+          "startedAt": null,
+          "completedAt": null,
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "job-demo-ready",
+      "caseId": "FIR-99",
+      "firProvided": true,
+      "name": "Anita",
+      "phone": "9000000001",
+      "label": "FIR-99 - Anita - 9000000001",
+      "zipName": "mobile_case.zip",
+      "zipSize": 3221225472,
+      "storedFileName": "job-demo-ready.zip",
+      "storedPath": "src/data/uploads/job-demo-ready.zip",
+      "checksum": "sha256:jobdemoready",
+      "status": "Ready",
+      "currentStep": "complete",
+      "createdAt": "2026-12-01T07:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "freezePipeline": true,
+      "artifacts": [
+        {
+          "id": "job-demo-ready-chat",
+          "name": "chat_export.json",
+          "type": "file",
+          "ext": "json",
+          "size": "2.4 MB",
+          "bytes": 2516582,
+          "modified": "Dec 01, 2026, 12:30 PM",
+          "modifiedAt": "2026-12-01T07:00:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ready-contacts",
+          "name": "contacts.csv",
+          "type": "file",
+          "ext": "csv",
+          "size": "420 KB",
+          "bytes": 430080,
+          "modified": "Dec 01, 2026, 12:30 PM",
+          "modifiedAt": "2026-12-01T07:00:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ready-media",
+          "name": "media_index.xml",
+          "type": "file",
+          "ext": "xml",
+          "size": "860 KB",
+          "bytes": 880640,
+          "modified": "Dec 01, 2026, 12:30 PM",
+          "modifiedAt": "2026-12-01T07:00:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ready-report",
+          "name": "AI_Summary.pdf",
+          "type": "file",
+          "ext": "pdf",
+          "size": "1.1 MB",
+          "bytes": 1153434,
+          "modified": "Dec 01, 2026, 12:30 PM",
+          "modifiedAt": "2026-12-01T07:00:00.000Z",
+          "status": "Ready"
+        },
+        {
+          "id": "job-demo-ready-hash",
+          "name": "hash_manifest.txt",
+          "type": "file",
+          "ext": "txt",
+          "size": "12 KB",
+          "bytes": 12288,
+          "modified": "Dec 01, 2026, 12:30 PM",
+          "modifiedAt": "2026-12-01T07:00:00.000Z",
+          "status": "Ready"
+        }
+      ],
+      "pipeline": [
+        {
+          "id": "intake",
+          "label": "Intake",
+          "description": "ZIP registered and queued for processing",
+          "status": "completed",
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "completedAt": "2026-12-01T10:00:00.000Z",
+          "data": {
+            "caseId": "FIR-99",
+            "subject": "Anita",
+            "phone": "9000000001",
+            "zipName": "mobile_case.zip",
+            "zipSize": "3.0 GB",
+            "receivedAt": "2026-12-01T07:00:00.000Z",
+            "checksum": "sha256:jobdemoready",
+            "storedAs": "job-demo-ready.zip",
+            "files": [
+              {
+                "name": "mobile_case.zip",
+                "size": "3.0 GB",
+                "type": "zip"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "description": "Archive unpacked and file tree built",
+          "status": "completed",
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "completedAt": "2026-12-01T10:00:00.000Z",
+          "data": {
+            "caseId": "FIR-99",
+            "subject": "Anita",
+            "phone": "9000000001",
+            "zipName": "mobile_case.zip",
+            "zipSize": "3.0 GB",
+            "entries": 5,
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parse",
+          "label": "Parse & index",
+          "description": "Artifacts parsed and indexed",
+          "status": "completed",
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "completedAt": "2026-12-01T10:00:00.000Z",
+          "data": {
+            "caseId": "FIR-99",
+            "subject": "Anita",
+            "phone": "9000000001",
+            "zipName": "mobile_case.zip",
+            "zipSize": "3.0 GB",
+            "files": [
+              {
+                "name": "chat_export.json",
+                "size": "2.4 MB",
+                "type": "json",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 12:30 PM"
+              },
+              {
+                "name": "contacts.csv",
+                "size": "420 KB",
+                "type": "csv",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 12:30 PM"
+              },
+              {
+                "name": "media_index.xml",
+                "size": "860 KB",
+                "type": "xml",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 12:30 PM"
+              },
+              {
+                "name": "AI_Summary.pdf",
+                "size": "1.1 MB",
+                "type": "pdf",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 12:30 PM"
+              },
+              {
+                "name": "hash_manifest.txt",
+                "size": "12 KB",
+                "type": "txt",
+                "status": "Ready",
+                "modified": "Dec 01, 2026, 12:30 PM"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ai",
+          "label": "AI analysis",
+          "description": "Automated forensic analysis",
+          "status": "completed",
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "completedAt": "2026-12-01T10:00:00.000Z",
+          "data": {
+            "caseId": "FIR-99",
+            "subject": "Anita",
+            "phone": "9000000001",
+            "zipName": "mobile_case.zip",
+            "zipSize": "3.0 GB",
+            "model": "Eagle-DF-AI v1",
+            "confidence": "0.86",
+            "findings": [
+              "Primary device identity matched to subject phone.",
+              "Timeline clusters generated for last 30 days.",
+              "Priority artifacts flagged for examiner review."
+            ]
+          }
+        },
+        {
+          "id": "review",
+          "label": "Examiner review",
+          "description": "Human verification of findings",
+          "status": "completed",
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "completedAt": "2026-12-01T10:00:00.000Z",
+          "data": {
+            "caseId": "FIR-99",
+            "subject": "Anita",
+            "phone": "9000000001",
+            "zipName": "mobile_case.zip",
+            "zipSize": "3.0 GB",
+            "reviewer": "Forensic Admin",
+            "checklist": [
+              {
+                "item": "Chain of custody verified",
+                "done": true
+              },
+              {
+                "item": "Hash match confirmed",
+                "done": true
+              },
+              {
+                "item": "AI findings validated",
+                "done": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "complete",
+          "label": "Complete",
+          "description": "Case package ready for explorer",
+          "status": "completed",
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "completedAt": "2026-12-01T10:00:00.000Z",
+          "data": {
+            "caseId": "FIR-99",
+            "subject": "Anita",
+            "phone": "9000000001",
+            "zipName": "mobile_case.zip",
+            "zipSize": "3.0 GB",
+            "packageReady": true,
+            "explorerPath": "FIR-99 - Anita - 9000000001",
+            "report": "AI_Summary.pdf",
+            "completedAt": "2026-12-01T10:00:00.000Z"
+          }
+        }
+      ]
+    }
+  ]
+}

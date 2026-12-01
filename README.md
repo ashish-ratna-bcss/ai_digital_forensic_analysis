@@ -7,8 +7,8 @@ Telangana Eagle Force — Digital Forensic Department portal.
 - React.js + Vite
 - JavaScript
 - Tailwind CSS
-- shadcn/ui
-- Lucide React
+- Jobs stored in `frontend/src/data/jobs.json`
+- ZIP uploads in `frontend/src/data/uploads/`
 
 ## Run
 
@@ -17,3 +17,12 @@ cd frontend
 npm install
 npm run dev
 ```
+
+Sign in with `admin` / `admin@123`.
+
+## Data
+
+No separate backend. Vite writes jobs to:
+
+- `frontend/src/data/jobs.json`
+- `frontend/src/data/uploads/`
