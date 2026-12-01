@@ -1,0 +1,18 @@
+/* Telangana Eagle Force design tokens */
+:root {
+  --eagle-navy-950: #040e1e;
+  --eagle-navy-900: #061427;
+  --eagle-navy-800: #0b1f3a;
+  --eagle-navy-700: #123056;
+  --eagle-gold-300: #f3d98a;
+  --eagle-gold-400: #e8c872;
+  --eagle-gold-500: #d4af37;
+  --eagle-gold-600: #b8902e;
+  --eagle-crimson: #c62828;
+  --eagle-field: #e8eef8;
+  --eagle-field-text: #1a2332;
+  --eagle-field-muted: #6b778c;
+  --eagle-glass: rgba(10, 24, 48, 0.55);
+  --eagle-glass-border: rgba(255, 255, 255, 0.22);
+  --eagle-shadow: 0 24px 80px rgba(3, 12, 28, 0.5);
+}
