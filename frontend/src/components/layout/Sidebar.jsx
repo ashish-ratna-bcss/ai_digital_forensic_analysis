@@ -138,18 +138,21 @@ export function Sidebar({
                       "group relative flex h-10 w-full items-center rounded-lg text-[13px] font-medium transition-colors",
                       collapsed ? "justify-center px-2" : "gap-3 px-3",
                       isActive
-                        ? "bg-white font-semibold text-[var(--eagle-navy-900)]"
+                        ? "bg-[rgba(232,200,114,0.16)] font-semibold text-[var(--eagle-gold-300)]"
                         : "text-white/70 hover:bg-white/[0.06] hover:text-white"
                     )
                   }
                 >
                   {({ isActive }) => (
                     <>
+                      {isActive ? (
+                        <span className="absolute inset-y-1.5 left-0 w-[3px] rounded-full bg-[var(--eagle-gold-400)]" />
+                      ) : null}
                       <Icon
                         className={cn(
                           "size-[18px] shrink-0",
                           isActive
-                            ? "text-[var(--eagle-navy-900)]"
+                            ? "text-[var(--eagle-gold-400)]"
                             : "text-white/55 group-hover:text-white"
                         )}
                         strokeWidth={1.9}
